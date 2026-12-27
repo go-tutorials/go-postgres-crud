@@ -68,3 +68,16 @@ curl -X DELETE http://localhost:8080/users/1
 ```
 
 The `dateOfBirth` field is represented as an RFC 3339 timestamp in JSON and stored as a PostgreSQL `DATE`.
+
+## Project structure
+
+```text
+go-postgres-crud/
+├── docker-compose.yml
+├── Dockerfile
+├── go.mod
+├── main.go
+├── db.go
+├── user.go
+└── init.sql
+```
