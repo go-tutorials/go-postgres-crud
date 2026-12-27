@@ -77,8 +77,6 @@ go-postgres-crud/
 ├── Dockerfile
 ├── go.mod
 ├── main.go
-├── db.go
-├── user.go
 └── init.sql
 ```
 
