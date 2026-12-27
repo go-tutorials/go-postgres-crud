@@ -81,3 +81,7 @@ go-postgres-crud/
 ├── user.go
 └── init.sql
 ```
+
+## Notes
+- Can run with debug mode
+- Cannot run by "go run main.go"
